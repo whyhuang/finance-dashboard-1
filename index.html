@@ -1,0 +1,136 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2709
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\paperw12240\paperh20160\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 <!DOCTYPE html>\
+<html lang="zh-TW">\
+<head>\
+    <meta charset="UTF-8">\
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">\
+    <title>\uc0\u37666 \u32218 \u30334 \u20998 \u30334  | \u27599 \u26085 \u36001 \u32147 \u33258 \u21205 \u21270 \u20736 \u34920 \u26495 </title>\
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>\
+    <style>\
+        :root \{\
+            --primary: #1a237e;\
+            --secondary: #c62828;\
+            --bg: #f0f2f5;\
+            --card-bg: #ffffff;\
+        \}\
+        body \{ font-family: 'PingFang TC', 'Microsoft JhengHei', sans-serif; background: var(--bg); margin: 0; padding: 20px; color: #333; \}\
+        .container \{ max-width: 1200px; margin: auto; \}\
+        header \{ display: flex; justify-content: space-between; align-items: center; margin-bottom: 30px; border-bottom: 3px solid var(--primary); padding-bottom: 10px; \}\
+        h1 \{ margin: 0; color: var(--primary); font-size: 24px; \}\
+        .date-badge \{ background: var(--primary); color: white; padding: 5px 15px; border-radius: 20px; font-size: 14px; \}\
+        \
+        /* \uc0\u25976 \u25818 \u21345 \u29255  */\
+        .grid \{ display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; margin-bottom: 30px; \}\
+        .card \{ background: var(--card-bg); padding: 20px; border-radius: 15px; box-shadow: 0 10px 20px rgba(0,0,0,0.05); transition: 0.3s; \}\
+        .card:hover \{ transform: translateY(-5px); \}\
+        .label \{ color: #777; font-size: 14px; margin-bottom: 10px; \}\
+        .val \{ font-size: 28px; font-weight: 800; color: var(--secondary); \}\
+        .sub-label \{ font-size: 12px; color: #999; margin-top: 5px; \}\
+\
+        /* \uc0\u20013 \u38291 \u21312 \u22602 \u65306 \u22294 \u34920 \u33287 \u26032 \u32862  */\
+        .main-content \{ display: grid; grid-template-columns: 2fr 1fr; gap: 20px; \}\
+        .section \{ background: white; padding: 25px; border-radius: 15px; box-shadow: 0 10px 20px rgba(0,0,0,0.05); \}\
+        h3 \{ margin-top: 0; border-left: 5px solid var(--primary); padding-left: 10px; \}\
+\
+        /* \uc0\u26032 \u32862 \u21015 \u34920  */\
+        .news-item \{ border-bottom: 1px solid #eee; padding: 12px 0; font-size: 14px; line-height: 1.6; \}\
+        .news-item:last-child \{ border: none; \}\
+        .tag \{ background: #e8eaf6; color: var(--primary); padding: 2px 8px; border-radius: 4px; font-size: 11px; font-weight: bold; margin-right: 5px; \}\
+\
+        @media (max-width: 768px) \{ .main-content \{ grid-template-columns: 1fr; \} \}\
+    </style>\
+</head>\
+<body>\
+    <div class="container">\
+        <header>\
+            <h1>\uc0\u55357 \u56522  \u37666 \u32218 \u30334 \u20998 \u30334  \u27599 \u26085 \u28966 \u40670 \u20736 \u34920 \u26495 </h1>\
+            <div class="date-badge">\uc0\u26356 \u26032 \u26085 \u26399 \u65306 2025/12/26</div>\
+        </header>\
+\
+        <div class="grid">\
+            <div class="card">\
+                <div class="label">\uc0\u21488 \u32929 \u21152 \u27402 \u25351 \u25976 </div>\
+                <div class="val">28,556 \uc0\u9650 </div>\
+                <div class="sub-label">\uc0\u20170 \u26085 \u21109 \u27511 \u21490 \u25910 \u30436 \u26032 \u39640 </div>\
+            </div>\
+            <div class="card">\
+                <div class="label">\uc0\u21488 \u31309 \u38651  (2330)</div>\
+                <div class="val">$1,510 \uc0\u9650 </div>\
+                <div class="sub-label">\uc0\u25910 \u30436 \u27511 \u21490 \u26032 \u39640 \u65292 \u27402 \u20540 \u29579 \u38936 \u36557 </div>\
+            </div>\
+            <div class="card">\
+                <div class="label">\uc0\u26032 \u21488 \u24163 \u21295 \u29575 </div>\
+                <div class="val">31.595</div>\
+                <div class="sub-label">\uc0\u21576 \u29694 \u32233 \u21319 \u36264 \u21218 \u65292 \u38748 \u24453 \u22806 \u36039 </div>\
+            </div>\
+            <div class="card">\
+                <div class="label">\uc0\u32879 \u28310 \u26371 \u21033 \u29575 \u38928 \u26399 </div>\
+                <div class="val">\uc0\u38477 \u24687  2-3 \u27425 </div>\
+                <div class="sub-label">2026 \uc0\u36008 \u24163 \u25919 \u31574 \u36681 \u36264 \u31337 \u23450 </div>\
+            </div>\
+        </div>\
+\
+        <div class="main-content">\
+            <div class="section">\
+                <h3>\uc0\u55357 \u56520  \u38364 \u37749 \u36039 \u29986 \u24180 \u24230 \u36264 \u21218 </h3>\
+                <canvas id="mainChart" height="150"></canvas>\
+                <div style="margin-top: 20px; font-size: 13px; color: #666;">\
+                    * \uc0\u35387 \u65306 \u40643 \u37329 \u33287 \u30333 \u37504 \u21453 \u26144 \u20102 \u24066 \u22580 \u23565 \u26044 \u20840 \u29699 \u36008 \u24163 \u23532 \u39686 \u21450 \u36890 \u33192 \u30340 \u38928 \u26399 \u12290 \
+                </div>\
+            </div>\
+\
+            <div class="section">\
+                <h3>\uc0\u55357 \u56560  \u20170 \u26085 \u26032 \u32862 \u37325 \u40670 \u25688 \u35201 </h3>\
+                <div class="news-item">\
+                    <span class="tag">\uc0\u32929 \u24066 </span> \u22806 \u36039 \u20241 \u20551 \u20013 \u65292 \u20839 \u36039 \u20027 \u23566 \u30436 \u21218 \u65292 OTC \u25351 \u25976 \u38936 \u20808 \u36942 \u39640 \u65292 \u36039 \u37329 \u31309 \u26997 \u21345 \u20301 \u20803 \u26376 \u34892 \u24773 \u12290 \
+                </div>\
+                <div class="news-item">\
+                    <span class="tag">\uc0\u29986 \u26989 </span> \u35352 \u25014 \u39636 \u26063 \u32676 \u24375 \u21218 \u65281 \u32654 \u20809 \u36001 \u22577 \u36229 \u38928 \u26399 \u65292 \u24118 \u21205 \u21335 \u20126 \u31185 \u12289 \u33775 \u37030 \u38651 \u27839 \u20116 \u26085 \u32218 \u21521 \u19978 \u12290 \
+                </div>\
+                <div class="news-item">\
+                    <span class="tag">\uc0\u23439 \u35264 </span> \u24029 \u26222  2.0 \u25919 \u31574 \u38928 \u26399 \u65306 \u38477 \u24687 \u33287 \u38364 \u31237 \u25104 \u28966 \u40670 \u65292 \u20840 \u29699 \u36001 \u25919 \u24801 \u21270 \u39080 \u38570 \u38656 \u38263 \u26399 \u30041 \u24847 \u12290 \
+                </div>\
+                <div class="news-item">\
+                    <span class="tag">\uc0\u40643 \u37329 </span> \u36991 \u38570 \u36039 \u37329 \u28263 \u20837 \u65292 \u37329 \u20729 \u20170 \u24180 \u24050 \u28466  70%\u65292 \u30333 \u37504 \u28466 \u24133 \u26356 \u36948  130%\u12290 \
+                </div>\
+            </div>\
+        </div>\
+    </div>\
+\
+    <script>\
+        const ctx = document.getElementById('mainChart').getContext('2d');\
+        new Chart(ctx, \{\
+            type: 'line',\
+            data: \{\
+                labels: ['Q1', 'Q2', 'Q3', 'Q4'],\
+                datasets: [\
+                    \{\
+                        label: '\uc0\u21488 \u32929 \u25351 \u25976  (%)',\
+                        data: [5, 12, 18, 23.5],\
+                        borderColor: '#2196F3',\
+                        tension: 0.3,\
+                        fill: false\
+                    \},\
+                    \{\
+                        label: '\uc0\u40643 \u37329 \u20729 \u26684  (%)',\
+                        data: [15, 30, 55, 70],\
+                        borderColor: '#FFC107',\
+                        tension: 0.3,\
+                        fill: false\
+                    \}\
+                ]\
+            \},\
+            options: \{\
+                responsive: true,\
+                plugins: \{ legend: \{ position: 'bottom' \} \}\
+            \}\
+        \});\
+    </script>\
+</body>\
+</html>}
